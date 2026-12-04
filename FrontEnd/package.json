@@ -16,8 +16,8 @@
     "bootstrap-icons": "^1.10.5",
     "chart.js": "^4.3.0",
     "material-table": "^2.0.3",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "react-form-stepper": "^2.0.3",
     "react-router-dom": "^6.11.2",
     "react-ssh2-hook": "^0.5.0",
@@ -27,12 +27,12 @@
     "xterm-addon-web-links": "^0.8.0"
   },
   "devDependencies": {
-    "@types/react": "^18.0.28",
-    "@types/react-dom": "^18.0.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.0.2",
     "eslint": "^8.38.0",
     "eslint-plugin-react": "^7.32.2",
-    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
     "eslint-plugin-react-refresh": "^0.3.4",
     "vite": "^8.0.16"
   }
